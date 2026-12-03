@@ -1,0 +1,18 @@
+calibration_date: '2026-06-07 17:33:53'
+camera_matrix:
+  columns: 3
+  data:
+  - [576.1006869165228, 0.0, 206.73487318160556]
+  - [0.0, 582.7203314858936, 182.73454524071414]
+  - [0.0, 0.0, 1.0]
+  rows: 3
+chessboard:
+  pattern_size: {columns: 9, rows: 7}
+  square_size_meters: 0.022
+distortion_coefficients:
+  columns: 5
+  data: [-0.08714362582084954, 0.8594616447283416, 0.009430133587914585, 0.016960209280647492,
+    -2.394617726857683]
+  rows: 1
+image_size: {height: 416, width: 416}
+rms_reprojection_error: 4.084111043100777
